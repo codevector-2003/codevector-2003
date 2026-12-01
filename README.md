@@ -15,7 +15,7 @@
 ## 👨‍💻 About Me
 
 * 🎓 CSE Undergraduate @ **University of Moratuwa**
-* 🔭 Currently working on **Intelligent Traffic Eco System**
+* 🔭 Currently working on **Agent Manager From WSO2**
 * 💡 Passionate about **interactive web apps & ML & DevOps**
 * 💬 Ask me about **React, Vue, Node.js, GSAP**
 * 📫 Reach me: **[harend.23@cse.mrt.ac.lk](mailto:harend.23@cse.mrt.ac.lk)**
