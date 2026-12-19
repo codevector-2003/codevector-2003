@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Haren Daishika</h1>
-<h3 align="center">Full Stack Developer from Sri Lanka 🇱🇰</h3>
+<h3 align="center">Developer|Researcher from Sri Lanka 🇱🇰</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=codevector-2003&label=Profile%20Views&color=0e75b6&style=flat" />
